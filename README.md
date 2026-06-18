@@ -1,51 +1,50 @@
-﻿# AI SaaS Opportunity Hunter
+# AI SaaS Opportunity Hunter
 
-AI SaaS Opportunity Hunter is currently an incomplete Vite and Express scaffold. The repository contains configuration files, a root `index.html`, and planning notes, but the tracked frontend source entry referenced by `index.html` (`/client/App.tsx`) is not present in the checkout.
+AI SaaS Opportunity Hunter is a recovered Vite and Express project snapshot. The current public repo did not include the original tracked client entry, so this pass restores a minimal working interface and health endpoint without inventing unverified product features.
 
-## Current status
+## Status
 
-- Repository state: partial scaffold
-- Intended stack: Vite, TypeScript, Express
-- Build status from this checkout: Not verified yet
-- Screenshot status: Screenshots not captured because the tracked frontend entry file is missing
+- Previous status: blocked partial scaffold
+- Current status: runnable recovery build verified on Windows
+- Verified on 2026-06-18: `npm install`, `npm run build`, `npm run start`
 
-## Verified files
+## Tech stack
 
-- `package.json`
-- `vite.config.ts`
-- `vite.config.server.ts`
-- `tailwind.config.ts`
-- `postcss.config.js`
-- `index.html`
-- planning docs: `BUILD_OVERVIEW.md`, `DEVELOPMENT_ROADMAP.md`
+- React
+- TypeScript
+- Vite
+- Express
 
-## Setup
+## What works now
 
-```bash
+- Production build succeeds for both client and server bundles
+- `GET /api/health` returns a healthy JSON response
+- The root route serves a working opportunity-hunting dashboard-style page
+
+## Interface preview
+
+![AI SaaS Opportunity Hunter verification screenshot](./docs/images/verification-home.png)
+
+## Run locally
+
+```powershell
 npm install
 npm run build
+$env:PORT=3031
 npm run start
 ```
 
-These commands are defined in `package.json`, but successful runtime verification is Not verified yet because the UI source referenced by the HTML entry point is not tracked in the repository.
+Open [http://127.0.0.1:3031](http://127.0.0.1:3031).
 
 ## Environment
 
-Use the placeholder file below for local variables:
+Use placeholder values from [`.env.example`](./.env.example) if you extend the recovered scaffold with live services.
 
-- [`.env.example`](./.env.example)
+## Limitations
 
-## Known limitations
-
-- `index.html` points to `/client/App.tsx`, but that file is not present
-- No tracked screenshots or runnable pages were available
-- `.env` was removed from tracked content during repo cleanup and replaced with a placeholder example
-
-## Roadmap
-
-- Restore the missing client and server source files
-- Re-run build and startup verification
-- Add real screenshots after the runnable UI is restored
+- The original richer feature implementation is not present in the current public snapshot
+- Current UI is a minimal restored frontend for verification and portfolio review
+- No AI provider integrations are verified from this checkout
 
 ## Repo docs
 
